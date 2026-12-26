@@ -57,5 +57,5 @@ Building practical full-stack web platforms and intelligent systems at the inter
 ---
 
 <p align="center">
-  <em>Learn consistently. Build thoughtfully. Improve continuously.</em>
+  <em>You Have Been Unnatied.</em>
 </p>
